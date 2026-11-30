@@ -34,33 +34,27 @@ Saya senang membangun aplikasi web yang rapi dari sisi *frontend* hingga *backen
 <table>
   <tr>
     <td><strong>💻 Languages</strong></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" /><br /><sub>JavaScript</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" /><br /><sub>TypeScript</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" /><br /><sub>Python</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="36" height="36" alt="C#" /><br /><sub>C#</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" alt="Java" /><br /><sub>Java</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="36" height="36" alt="HTML5" /><br /><sub>HTML5</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="36" height="36" alt="CSS3" /><br /><sub>CSS3</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" /><br /><sub>JavaScript</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" /><br /><sub>TypeScript</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" /><br /><sub>Python</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="36" height="36" alt="C#" /><br /><sub>C#</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" alt="Java" /><br /><sub>Java</sub></td>
   </tr>
   <tr>
     <td><strong>🎨 Frontend & UI</strong></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" height="36" alt="React" /><br /><sub>React</sub></td>
-    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=nextjs" width="36" height="36" alt="Next.js" /><br /><sub>Next.js</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" /><br /><sub>Tailwind CSS</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="36" height="36" alt="Figma" /><br /><sub>Figma</sub></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="36" height="36" alt="HTML5" /><br /><sub>HTML5</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="36" height="36" alt="CSS3" /><br /><sub>CSS3</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" height="36" alt="React" /><br /><sub>React</sub></td>
+    <td align="center" width="94"><img src="https://skillicons.dev/icons?i=nextjs" width="36" height="36" alt="Next.js" /><br /><sub>Next.js</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" /><br /><sub>Tailwind</sub></td>
   </tr>
   <tr>
     <td><strong>🗄️ Database & Tools</strong></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" /><br /><sub>MySQL</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt="Git" /><br /><sub>Git</sub></td>
-    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=github" width="36" height="36" alt="GitHub" /><br /><sub>GitHub</sub></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" /><br /><sub>MySQL</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt="Git" /><br /><sub>Git</sub></td>
+    <td align="center" width="94"><img src="https://skillicons.dev/icons?i=github" width="36" height="36" alt="GitHub" /><br /><sub>GitHub</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="36" height="36" alt="Figma" /><br /><sub>Figma</sub></td>
+    <td width="94"></td>
   </tr>
 </table>
 </div>
